@@ -63,7 +63,7 @@ const omituserwithoutemail: userwithoutemail = {
 }
 
 //Record <K,V>
-
+//In Recoed union of three means in Rolek that all three conination should be present
 type Rolek = "admin" | "user" | "editor";
 type Rolecheck = Record<Rolek, user10>;
 
